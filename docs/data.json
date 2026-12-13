@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:48:33+00:00",
+  "updated_at": "2026-12-13T08:34:43+00:00",
   "watches": {
     "claude-code-releases": {
       "id": "claude-code-releases",
       "name": "Claude Code — nouvelles versions",
       "url": "https://github.com/anthropics/claude-code/releases",
       "selector": "a[href*='/releases/tag/']",
-      "last_checked": "2026-12-12T19:48:33+00:00",
+      "last_checked": "2026-12-13T08:34:43+00:00",
       "hash": "7a2b37980ccd8800f71d24327cb054f79a986c7fe4bda7d45295a0d5620a91b8",
       "excerpt": "v2.1.346 Read more v2.1.345 Read more v2.1.341 Read more v2.1.340 v2.1.339 Read more v2.1.337 Read more v2.1.336 Read more v2.1.335 Read more v2.1.334 Read more v2.1.333 Read more",
       "last_change": "2026-12-12T04:12:39+00:00",
